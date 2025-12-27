@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PracticeJWTAPI", "PracticeJWTAPI\PracticeJWTAPI.csproj", "{5C8FD4F9-7290-47C0-A06E-2504A25910AA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PracticeJWTUI", "PracticeJWTUI\PracticeJWTUI.csproj", "{B2CB21CC-7212-479B-9A74-76D479A159C9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5C8FD4F9-7290-47C0-A06E-2504A25910AA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5C8FD4F9-7290-47C0-A06E-2504A25910AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5C8FD4F9-7290-47C0-A06E-2504A25910AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5C8FD4F9-7290-47C0-A06E-2504A25910AA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B2CB21CC-7212-479B-9A74-76D479A159C9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B2CB21CC-7212-479B-9A74-76D479A159C9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B2CB21CC-7212-479B-9A74-76D479A159C9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B2CB21CC-7212-479B-9A74-76D479A159C9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6217B3CA-654A-4A6A-BE16-085B4B38DD72}
+	EndGlobalSection
+EndGlobal
